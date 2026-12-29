@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:PedidosDonaTere.Client.ViewModels"
+    x:Class="PedidosDonaTere.Client.MainPageMovil" BackgroundColor="{StaticResource Fondo}">
+    <Grid RowDefinitions="*,Auto,Auto">
+        <Grid Padding="16,16,16,8" IsVisible="{Binding PedidosVisible}"><ContentView BindingContext="{Binding Pedidos}" ControlTemplate="{StaticResource PedidosMovilView}" /></Grid>
+        <Grid Padding="16,16,16,8" IsVisible="{Binding ProductosVisible}"><ContentView BindingContext="{Binding Productos}" ControlTemplate="{StaticResource ProductosMovilView}" /></Grid>
+        <Grid Padding="16,16,16,8" IsVisible="{Binding ReporteVisible}"><ContentView BindingContext="{Binding Reporte}" ControlTemplate="{StaticResource ReporteMovilView}" /></Grid>
+
+
+        <Label Grid.Row="1" Text="{Binding Mensaje}" HorizontalOptions="Center" Padding="8,4" Style="{StaticResource Negrita}" />
+
+        <Grid Grid.Row="2" ColumnDefinitions="*,*,*" BackgroundColor="{StaticResource Menu}">
+            <Button Grid.Column="0" Text="📋 Pedidos" Command="{Binding IrCommand}" CommandParameter="Pedidos" Style="{StaticResource BotonBarra}" />
+<BoxView Grid.Column="0" HeightRequest="4" VerticalOptions="Start" Color="White" IsVisible="{Binding PedidosVisible}" />
+            <Button Grid.Column="1" Text="🫔 Productos" Command="{Binding IrCommand}" CommandParameter="Productos" Style="{StaticResource BotonBarra}" />
+<BoxView Grid.Column="1" HeightRequest="4" VerticalOptions="Start" Color="White" IsVisible="{Binding ProductosVisible}" />
+            <Button Grid.Column="2" Text="📊 Reportes" Command="{Binding IrCommand}" CommandParameter="Reporte" Style="{StaticResource BotonBarra}" />
+<BoxView Grid.Column="2" HeightRequest="4" VerticalOptions="Start" Color="White" IsVisible="{Binding ReporteVisible}" />
+        </Grid>
+    </Grid>
+</ContentPage>

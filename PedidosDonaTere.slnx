@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PedidosDonaTere.Api/PedidosDonaTere.Api.csproj" />
+  <Project Path="PedidosDonaTere.Client/PedidosDonaTere.Client.csproj" Id="d50ba2e8-8c4a-44b8-b7ff-f4087aa26b43" />
+  <Project Path="PedidosDonaTere.Core/PedidosDonaTere.Core.csproj" />
+  <Project Path="TamalesDonaTere.Wpf/TamalesDonaTere.Wpf.csproj" />
+</Solution>

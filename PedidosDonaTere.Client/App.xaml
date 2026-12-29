@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PedidosDonaTere.Client.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Views/PedidosMovilView.xaml" />
+                <ResourceDictionary Source="Views/ProductosMovilView.xaml" />
+                <ResourceDictionary Source="Views/ReporteMovilView.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+            <Color x:Key="Primario">#C2410C</Color>
+            <Color x:Key="PrimarioClaro">#FFEDD5</Color>
+            <Color x:Key="Menu">#431407</Color>
+            <Color x:Key="Fondo">#FFF7ED</Color>
+            <Color x:Key="Texto">#1C1917</Color>
+            <Color x:Key="TextoSuave">#78716C</Color>
+            <Color x:Key="Borde">#E7E5E4</Color>
+            <Color x:Key="Exito">#15803D</Color>
+            <Color x:Key="Peligro">#B91C1C</Color>
+            <Style TargetType="Label"><Setter Property="TextColor" Value="{StaticResource Texto}"/><Setter Property="FontSize" Value="16"/></Style>
+            <Style x:Key="Titulo" TargetType="Label"><Setter Property="TextColor" Value="{StaticResource Texto}"/><Setter Property="FontSize" Value="26"/><Setter Property="FontAttributes" Value="Bold"/></Style>
+            <Style x:Key="Negrita" TargetType="Label"><Setter Property="TextColor" Value="{StaticResource Texto}"/><Setter Property="FontSize" Value="16"/><Setter Property="FontAttributes" Value="Bold"/></Style>
+            <Style x:Key="Gris" TargetType="Label"><Setter Property="TextColor" Value="{StaticResource TextoSuave}"/><Setter Property="FontSize" Value="13"/></Style>
+            <Style TargetType="Button"><Setter Property="BackgroundColor" Value="{StaticResource Primario}"/><Setter Property="TextColor" Value="White"/><Setter Property="FontAttributes" Value="Bold"/><Setter Property="CornerRadius" Value="14"/></Style>
+            <Style x:Key="BotonSecundario" TargetType="Button"><Setter Property="BackgroundColor" Value="{StaticResource PrimarioClaro}"/><Setter Property="TextColor" Value="{StaticResource Menu}"/><Setter Property="FontAttributes" Value="Bold"/><Setter Property="CornerRadius" Value="14"/></Style>
+            <Style x:Key="BotonPeligro" TargetType="Button"><Setter Property="BackgroundColor" Value="{StaticResource Peligro}"/><Setter Property="TextColor" Value="White"/><Setter Property="FontAttributes" Value="Bold"/><Setter Property="CornerRadius" Value="14"/></Style>
+            <Style x:Key="BotonBarra" TargetType="Button"><Setter Property="BackgroundColor" Value="Transparent"/><Setter Property="TextColor" Value="White"/><Setter Property="CornerRadius" Value="0"/><Setter Property="HeightRequest" Value="64"/></Style>
+            <Style x:Key="Tarjeta" TargetType="Border"><Setter Property="BackgroundColor" Value="White"/><Setter Property="Stroke" Value="{StaticResource Borde}"/><Setter Property="StrokeShape" Value="RoundRectangle 14"/><Setter Property="Padding" Value="14"/></Style>
+            <Style TargetType="Entry"><Setter Property="TextColor" Value="{StaticResource Texto}"/><Setter Property="BackgroundColor" Value="White"/></Style>
+            <Style TargetType="Picker"><Setter Property="TextColor" Value="{StaticResource Texto}"/><Setter Property="TitleColor" Value="{StaticResource TextoSuave}"/></Style>
+            <Style TargetType="DatePicker"><Setter Property="TextColor" Value="{StaticResource Texto}"/></Style>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

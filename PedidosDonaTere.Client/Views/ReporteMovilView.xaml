@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:PedidosDonaTere.Client.ViewModels">
+    <ControlTemplate x:Key="ReporteMovilView">
+<ScrollView><VerticalStackLayout Spacing="14"><Label Text="Reporte" Style="{StaticResource Titulo}" />
+<Grid ColumnDefinitions="*,*" ColumnSpacing="8"><Button Text="Este mes" Command="{Binding EsteMesCommand}" /><Button Grid.Column="1" Text="Mes pasado" Style="{StaticResource BotonSecundario}" Command="{Binding MesPasadoCommand}" /></Grid>
+<Border Style="{StaticResource Tarjeta}"><VerticalStackLayout><Label Text="{Binding Titulo}" Style="{StaticResource Gris}" /><Label Text="{Binding Ganancias}" FontSize="36" FontAttributes="Bold" TextColor="{StaticResource Primario}"/></VerticalStackLayout></Border>
+<Border Style="{StaticResource Tarjeta}"><VerticalStackLayout Spacing="12"><Label Text="Los 5 productos más pedidos (histórico)" Style="{StaticResource Negrita}" /><VerticalStackLayout Spacing="10" BindableLayout.ItemsSource="{Binding Productos}" BindableLayout.EmptyView="Sin datos"><BindableLayout.ItemTemplate><DataTemplate><Grid ColumnDefinitions="28,*,Auto" RowDefinitions="Auto,Auto" ColumnSpacing="8"><Label Text="{Binding Posicion}" Style="{StaticResource Negrita}" TextColor="{StaticResource Primario}"/><Label Grid.Column="1" Text="{Binding Nombre}" Style="{StaticResource Negrita}" /><Label Grid.Column="2" Text="{Binding Cantidad}" Style="{StaticResource Negrita}" />
+<ProgressBar Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="2" Progress="{Binding Progreso}" ProgressColor="{StaticResource Primario}"/></Grid></DataTemplate></BindableLayout.ItemTemplate></VerticalStackLayout></VerticalStackLayout></Border>
+</VerticalStackLayout></ScrollView>
+    </ControlTemplate>
+</ResourceDictionary>

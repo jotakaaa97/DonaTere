@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:vm="clr-namespace:PedidosDonaTere.Client.ViewModels">
+    <ControlTemplate x:Key="ProductosMovilView">
+<Grid RowDefinitions="Auto,Auto,Auto,Auto,*" RowSpacing="10">
+<Label Text="Productos" Style="{StaticResource Titulo}" />
+<ScrollView Grid.Row="1" Orientation="Horizontal"><HorizontalStackLayout Spacing="8" BindableLayout.ItemsSource="{Binding Categorias}"><BindableLayout.ItemTemplate><DataTemplate><Button Text="{Binding Nombre}" Style="{StaticResource BotonSecundario}" Command="{Binding SeleccionarCommand, Source={RelativeSource AncestorType={x:Type vm:ProductosViewModel}}}" CommandParameter="{Binding .}" /></DataTemplate></BindableLayout.ItemTemplate></HorizontalStackLayout></ScrollView>
+<Label Grid.Row="3" Text="{Binding TituloProductos}" Style="{StaticResource Negrita}" FontSize="20"/>
+<ScrollView Grid.Row="4"><VerticalStackLayout Spacing="10" BindableLayout.ItemsSource="{Binding Productos}" BindableLayout.EmptyView="No hay productos en esta categoría"><BindableLayout.ItemTemplate><DataTemplate><Border Style="{StaticResource Tarjeta}"><Grid ColumnDefinitions="*,Auto,Auto" RowDefinitions="Auto,Auto" ColumnSpacing="10">
+<Label Text="{Binding Nombre}" Style="{StaticResource Negrita}" /><Label Grid.Row="1" Text="{Binding Precio}" Style="{StaticResource Negrita}" TextColor="{StaticResource Primario}"/>
+<Label Grid.Column="1" Text="{Binding Estado}" Style="{StaticResource Gris}" /></Grid></Border></DataTemplate></BindableLayout.ItemTemplate></VerticalStackLayout></ScrollView></Grid>
+    </ControlTemplate>
+</ResourceDictionary>
